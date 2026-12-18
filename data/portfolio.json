@@ -27,6 +27,7 @@
       "visit": "Visit site",
       "repo": "View repository",
       "preview": "Open preview",
+      "live": "Visit gtboost.com.br",
       "not_live": "Redesign, not published yet",
       "sites_heading": "Sites I build and optimise",
       "code_heading": "Code",
@@ -78,6 +79,7 @@
       "visit": "Visitar o site",
       "repo": "Ver repositório",
       "preview": "Abrir prévia",
+      "live": "Visitar gtboost.com.br",
       "not_live": "Redesign, ainda não publicado",
       "sites_heading": "Sites que construo e otimizo",
       "code_heading": "Código",
@@ -534,6 +536,7 @@
       "name": "GT Boost",
       "url": "https://github.com/gabriel-trovo/gt-boost",
       "crumb": "github.com › gabriel-trovo › gt-boost",
+      "live": "https://gtboost.com.br/",
       "preview": "https://gabriel-trovo.github.io/gt-boost/",
       "images": [
         "desktop",
