@@ -52,6 +52,8 @@ def result(project: dict, lang: str, ui: dict) -> str:
         actions.append(f'<span class="result__state">{escape(ui["not_live"])}</span>')
     elif project["kind"] == "code":
         actions.append(f'<a href="{escape(project["url"])}" rel="noopener">{escape(ui["repo"])}</a>')
+        if project.get("live"):
+            actions.append(f'<a href="{escape(project["live"])}" rel="noopener">{escape(ui["live"])}</a>')
         if project.get("preview"):
             actions.append(f'<a href="{escape(project["preview"])}" rel="noopener">{escape(ui["preview"])}</a>')
     elif featured:
